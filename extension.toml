@@ -1,0 +1,7 @@
+id = "nuba"
+name = "Nuba"
+version = "0.0.1"
+schema_version = 1
+authors = ["Dela Dels"]
+description = ""
+repository = "https://github.com/your-name/my-zed-extension"
